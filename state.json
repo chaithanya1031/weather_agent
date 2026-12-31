@@ -3,18 +3,18 @@
   "last_alert_fingerprint": "56b7f56aca5c",
   "snapshot": {
     "place": "Surampalem, Andhra Pradesh",
-    "condition": "Clear sky",
-    "weather_code": 0,
+    "condition": "Overcast",
+    "weather_code": 3,
     "metrics": {
-      "time": "2026-12-31T04:15",
+      "time": "2026-12-31T12:30",
       "interval": 900,
-      "temperature_2m": 27.7,
-      "apparent_temperature": 30.0,
-      "relative_humidity_2m": 63,
+      "temperature_2m": 26.1,
+      "apparent_temperature": 27.9,
+      "relative_humidity_2m": 69,
       "rain": 0.0,
-      "weather_code": 0,
-      "wind_speed_10m": 10.7,
-      "surface_pressure": 1010.7
+      "weather_code": 3,
+      "wind_speed_10m": 13.7,
+      "surface_pressure": 1006.9
     }
   }
 }
