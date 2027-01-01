@@ -6,15 +6,15 @@
     "condition": "Overcast",
     "weather_code": 3,
     "metrics": {
-      "time": "2026-12-31T20:15",
+      "time": "2027-01-01T01:15",
       "interval": 900,
-      "temperature_2m": 23.1,
-      "apparent_temperature": 25.9,
-      "relative_humidity_2m": 86,
+      "temperature_2m": 21.3,
+      "apparent_temperature": 23.9,
+      "relative_humidity_2m": 88,
       "rain": 0.0,
       "weather_code": 3,
-      "wind_speed_10m": 9.4,
-      "surface_pressure": 1007.2
+      "wind_speed_10m": 6.2,
+      "surface_pressure": 1008.4
     }
   }
 }
