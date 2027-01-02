@@ -6,15 +6,15 @@
     "condition": "Clear sky",
     "weather_code": 0,
     "metrics": {
-      "time": "2027-01-02T03:00",
+      "time": "2027-01-02T10:30",
       "interval": 900,
-      "temperature_2m": 24.4,
-      "apparent_temperature": 26.9,
-      "relative_humidity_2m": 73,
+      "temperature_2m": 27.6,
+      "apparent_temperature": 28.6,
+      "relative_humidity_2m": 59,
       "rain": 0.0,
       "weather_code": 0,
-      "wind_speed_10m": 7.0,
-      "surface_pressure": 1011.6
+      "wind_speed_10m": 15.7,
+      "surface_pressure": 1009.2
     }
   }
 }
