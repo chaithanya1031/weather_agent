@@ -1,20 +1,20 @@
 {
-  "last_notified_at": 1798843805,
-  "last_alert_fingerprint": "702e44ef1b57",
+  "last_notified_at": 1798910029,
+  "last_alert_fingerprint": "6f1cc04daa06",
   "snapshot": {
     "place": "Surampalem, Andhra Pradesh",
     "condition": "Clear sky",
     "weather_code": 0,
     "metrics": {
-      "time": "2027-01-02T10:30",
+      "time": "2027-01-02T17:00",
       "interval": 900,
-      "temperature_2m": 27.6,
-      "apparent_temperature": 28.6,
-      "relative_humidity_2m": 59,
+      "temperature_2m": 23.4,
+      "apparent_temperature": 26.3,
+      "relative_humidity_2m": 86,
       "rain": 0.0,
       "weather_code": 0,
-      "wind_speed_10m": 15.7,
-      "surface_pressure": 1009.2
+      "wind_speed_10m": 9.9,
+      "surface_pressure": 1012.8
     }
   }
 }
